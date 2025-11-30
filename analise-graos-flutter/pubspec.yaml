@@ -1,0 +1,33 @@
+name: pureza_grain_classifier
+description: Sistema de classificação de grãos
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.5
+  image_picker: ^0.8.6
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.1
+  path: ^1.8.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/soja.png
+    - assets/images/milho.png
+    - assets/images/feijao.png
+    - assets/images/arroz.png
+    - assets/images/splash_logo.png
